@@ -3,6 +3,11 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+  if (location.hash === '#appointment' && !$('#appointment')) {
+    location.replace($('.nav-cta').href);
+    return;
+  }
+
   // Header and mobile menu
   const header = $('.site-header');
   const toggle = $('.menu-toggle');
@@ -23,6 +28,7 @@
   const sections = navLinks.map((a) => document.getElementById(a.dataset.nav));
   const onScroll = () => {
     header.classList.toggle('scrolled', window.scrollY > 10);
+    if (!sections[0]) return;
     let current = sections[0];
     for (const s of sections) if (s.getBoundingClientRect().top <= 140) current = s;
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = sections[sections.length - 1];
@@ -149,11 +155,8 @@
   };
   f.date.addEventListener('change', fillTimes);
 
-  $$('[data-service]').forEach((a) => a.addEventListener('click', () => {
-    if (!confirmation.hidden) resetForm();
-    f.serviceId.value = a.dataset.service;
-    setError('serviceId', '');
-  }));
+  const requested = new URLSearchParams(location.search).get('service');
+  if (requested && [...f.serviceId.options].some((o) => o.value === requested)) f.serviceId.value = requested;
 
   form.addEventListener('input', (ev) => { if (ev.target.name && ev.target.name !== 'date') setError(ev.target.name, ''); });
 

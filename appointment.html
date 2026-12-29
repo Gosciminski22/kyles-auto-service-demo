@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schedule an Appointment | Kyle&#39;s Auto Service</title>
+<meta name="description" content="Request an auto service appointment with Kyle&#39;s Auto Service in Bridgeport, PA.">
+<link rel="canonical" href="https://gosciminski22.github.io/kyles-auto-service-demo/appointment.html">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Schedule an Appointment | Kyle&#39;s Auto Service">
+<meta property="og:description" content="Request an auto service appointment with Kyle&#39;s Auto Service in Bridgeport, PA.">
+<meta property="og:url" content="https://gosciminski22.github.io/kyles-auto-service-demo/appointment.html">
+<meta property="og:image" content="https://gosciminski22.github.io/kyles-auto-service-demo/assets/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:ital,wght@0,600;0,700;1,700;1,800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Kyle's Auto Service","url":"https://gosciminski22.github.io/kyles-auto-service-demo/","image":"https://gosciminski22.github.io/kyles-auto-service-demo/assets/images/shop-bay.webp","logo":"https://gosciminski22.github.io/kyles-auto-service-demo/assets/logo.png","telephone":"(484) 318-9547","email":"kyleseliteautoservices@gmail.com","address":"16 2nd St, Bridgeport, PA 19405","sameAs":["https://www.facebook.com/p/Kyles-Elite-Auto-Service-61593758712232/","https://www.instagram.com/Kyles_elite_auto_service","https://www.google.com/maps?cid=273534678369538726"]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/site.js" defer></script>
+<meta name="robots" content="noindex, nofollow"><style>.js .reveal{opacity:1;transform:none}</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html#home" aria-label="Kyle&#39;s Auto Service home"><img class="logo logo-nav" src="assets/logo.png" width="454" height="124" alt="KAS – Kyle&#39;s Auto Service"><span class="brand-name">Kyle&#39;s Auto Service</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul><li><a href="index.html#home" data-nav="home">Home</a></li><li><a href="index.html#services" data-nav="services">Services</a></li><li><a href="index.html#about" data-nav="about">About</a></li><li><a href="index.html#gallery" data-nav="gallery">Gallery</a></li><li><a href="index.html#contact" data-nav="contact">Contact</a></li></ul>
+      <a class="btn btn-primary nav-cta-mobile" href="appointment.html">Schedule Appointment</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="appointment.html">Schedule Appointment</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section appointment-page" id="appointment" aria-labelledby="appointment-title">
+    <div class="container appointment-grid">
+      <div class="appointment-copy">
+        <a class="text-link back-link" href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg> Back to Home</a>
+        <p class="eyebrow">Appointments</p>
+        <h1 id="appointment-title">Schedule an Appointment</h1>
+        <p>Send us a request with your preferred date and time. We'll reach out to confirm your appointment.</p>
+        <ol class="steps">
+          <li><span>1</span>Tell us about your vehicle</li>
+          <li><span>2</span>Pick a preferred date and time</li>
+          <li><span>3</span>We contact you to confirm</li>
+        </ol>
+        <p class="call-alt">Prefer to call? <a href="tel:+14843189547">(484) 318-9547</a></p>
+      </div>
+      <div class="form-card">
+      <form id="appointment-form" novalidate>
+        <fieldset>
+          <legend>Your information</legend>
+          <div class="fields">
+            
+    <div class="field full">
+      <label for="name">Full name</label>
+      <input id="name" name="name" aria-describedby="name-error" required autocomplete="name" maxlength="100">
+      <p class="error" id="name-error"></p>
+    </div>
+            
+    <div class="field ">
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" aria-describedby="phone-error" required type="tel" autocomplete="tel" maxlength="30">
+      <p class="error" id="phone-error"></p>
+    </div>
+            
+    <div class="field ">
+      <label for="email">Email address</label>
+      <input id="email" name="email" aria-describedby="email-error" required type="email" autocomplete="email" maxlength="120">
+      <p class="error" id="email-error"></p>
+    </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Service and vehicle</legend>
+          <div class="fields three">
+            
+    <div class="field full">
+      <label for="serviceId">Service needed</label>
+      <select id="serviceId" name="serviceId" aria-describedby="serviceId-error" required>
+              <option value="">Select a service</option>
+              <optgroup label="Maintenance"><option value="oil-changes">Oil Changes</option><option value="fluid-checks-and-replacements">Fluid Checks and Replacements</option><option value="preventative-maintenance">Preventative Maintenance</option><option value="filter-replacements">Filter Replacements</option></optgroup><optgroup label="Brakes &amp; Suspension"><option value="brake-pad-and-rotor-replacement">Brake Pad and Rotor Replacement</option><option value="brake-inspections">Brake Inspections</option><option value="suspension-repairs">Suspension Repairs</option><option value="steering-components">Steering Components</option></optgroup><optgroup label="Engine &amp; Diagnostics"><option value="check-engine-light-diagnostics">Check Engine Light Diagnostics</option><option value="engine-performance">Engine Performance</option><option value="electrical-diagnostics">Electrical Diagnostics</option><option value="general-engine-repairs">General Engine Repairs</option></optgroup><optgroup label="General Automotive Repairs"><option value="battery-replacement">Battery Replacement</option><option value="belts-and-hoses">Belts and Hoses</option><option value="cooling-system-repairs">Cooling System Repairs</option><option value="general-vehicle-maintenance">General Vehicle Maintenance</option></optgroup>
+              <option value="other">Other / Not sure</option>
+            </select>
+      <p class="error" id="serviceId-error"></p>
+    </div>
+            
+    <div class="field ">
+      <label for="year">Year</label>
+      <input id="year" name="year" aria-describedby="year-error" required type="number" inputmode="numeric" min="1900" max="2028" placeholder="2018">
+      <p class="error" id="year-error"></p>
+    </div>
+            
+    <div class="field ">
+      <label for="make">Make</label>
+      <input id="make" name="make" aria-describedby="make-error" required maxlength="50" placeholder="Toyota">
+      <p class="error" id="make-error"></p>
+    </div>
+            
+    <div class="field ">
+      <label for="model">Model</label>
+      <input id="model" name="model" aria-describedby="model-error" required maxlength="50" placeholder="Camry">
+      <p class="error" id="model-error"></p>
+    </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Preferred time</legend>
+          <div class="fields">
+            
+    <div class="field ">
+      <label for="date">Preferred date</label>
+      <input id="date" name="date" aria-describedby="date-error" required type="date" min="2026-12-29">
+      <p class="error" id="date-error"></p>
+    </div>
+            
+    <div class="field ">
+      <label for="time">Preferred time</label>
+      <select id="time" name="time" aria-describedby="time-error" required disabled><option value="">Choose a date first</option></select>
+      <p class="error" id="time-error"></p>
+    </div>
+            
+    <div class="field full">
+      <label for="notes">Additional notes <span class="optional">(optional)</span></label>
+      <textarea id="notes" name="notes" rows="4" maxlength="1500" aria-describedby="notes-error" placeholder="Tell us about any noises, warning lights, or concerns."></textarea>
+      <p class="error" id="notes-error"></p>
+    </div>
+          </div>
+        </fieldset>
+        <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <p class="form-status" id="form-status" role="alert"></p>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Submit Appointment Request</button>
+      </form>
+      <div class="confirmation" id="confirmation" hidden tabindex="-1">
+        <span class="confirm-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <h2>Request received</h2>
+        <p>Thank you<span id="confirm-name"></span>. We received your appointment request, and the shop will contact you to confirm your appointment.</p>
+        <p class="confirm-summary" id="confirm-summary"></p>
+        <div class="actions confirm-actions"><a class="btn btn-primary" href="index.html">Back to Home</a><button class="btn btn-secondary" type="button" id="new-request">Submit another request</button></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html#home" aria-label="Kyle&#39;s Auto Service home"><img class="logo logo-footer" src="assets/logo.png" width="454" height="124" alt="KAS – Kyle&#39;s Auto Service"></a>
+      <p class="footer-name">Kyle&#39;s Auto Service</p>
+      <p class="muted">Reliable automotive maintenance and repair services you can trust.</p>
+      <ul class="social"><li><a href="https://www.facebook.com/p/Kyles-Elite-Auto-Service-61593758712232/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/Kyles_elite_auto_service" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.google.com/maps?cid=273534678369538726" target="_blank" rel="noopener">Google</a></li></ul>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Quick Links</h2>
+      <ul class="footer-links"><li><a href="index.html#home">Home</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#gallery">Gallery</a></li><li><a href="index.html#contact">Contact</a></li><li><a href="appointment.html">Schedule Appointment</a></li></ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <ul class="footer-links"><li><a href="tel:+14843189547">(484) 318-9547</a></li><li><a href="mailto:kyleseliteautoservices@gmail.com">kyleseliteautoservices@gmail.com</a></li><li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=16%202nd%20St%2C%20Bridgeport%2C%20PA%2019405" target="_blank" rel="noopener">16 2nd St, Bridgeport, PA 19405</a></li></ul>
+    </div>
+    <div>
+      <h2>Hours</h2>
+      <dl class="hours"><div><dt>Monday – Thursday</dt><dd>9:00 AM – 5:00 PM</dd></div><div><dt>Friday</dt><dd>9:00 AM – 4:00 PM</dd></div><div><dt>Saturday</dt><dd>9:00 AM – 1:00 PM</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Kyle&#39;s Auto Service. All rights reserved.</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lb-btn lb-close" aria-label="Close photo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="lb-btn lb-prev" aria-label="Previous photo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure>
+    <div class="lb-media"></div>
+    <figcaption><strong class="lb-title"></strong><span class="lb-meta"></span></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-next" aria-label="Next photo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<script type="application/json" id="site-data">{"gallery":[{"id":"shop-bay","title":"Service in progress","category":"Vehicles Being Serviced","src":"assets/images/shop-bay.webp","thumb":"assets/images/shop-bay-sm.webp","before":""},{"id":"brake-job","title":"Brake rotor and caliper","category":"Completed Repairs","src":"assets/images/brake-job.webp","thumb":"assets/images/brake-job-sm.webp","before":""},{"id":"on-lift","title":"Vehicle on the lift","category":"Workshop & Equipment","src":"assets/images/on-lift.webp","thumb":"assets/images/on-lift-sm.webp","before":""},{"id":"white-coupe","title":"Coupe in the shop","category":"Vehicles Being Serviced","src":"assets/images/white-coupe.webp","thumb":"assets/images/white-coupe-sm.webp","before":""},{"id":"truck","title":"Truck in the service bay","category":"Vehicles Being Serviced","src":"assets/images/truck.webp","thumb":"assets/images/truck-sm.webp","before":""},{"id":"workshop-floor","title":"Inside the workshop","category":"Workshop & Equipment","src":"assets/images/workshop-floor.webp","thumb":"assets/images/workshop-floor-sm.webp","before":""},{"id":"repair-detail","title":"Repair work up close","category":"Other Work","src":"assets/images/repair-detail.webp","thumb":"assets/images/repair-detail-sm.webp","before":""},{"id":"outside","title":"Vehicles outside the shop","category":"Other Work","src":"assets/images/outside.webp","thumb":"assets/images/outside-sm.webp","before":""},{"id":"green-coupe","title":"Finished vehicle","category":"Completed Repairs","src":"assets/images/green-coupe.webp","thumb":"assets/images/green-coupe-sm.webp","before":""}],"hours":{"0":null,"1":[9,17],"2":[9,17],"3":[9,17],"4":[9,17],"5":[9,16],"6":[9,13]}}</script>
+</body>
+</html>
